@@ -1,0 +1,1 @@
+[Slack Support](https://join.slack.com/t/vaadin-app-layout/shared_invite/enQtMjQ0NDk0MTIyNjMwLTg3N2YxMzc3NDBhODY4ZGZhNDZlOTRmNzk3MjZhYzE3Nzg1YzQ3MGY0MDEyZTY2ZWRmMzlmOWM2MGE1OGRlZTM)
