@@ -18,6 +18,6 @@ The App-Layout relies on the Polymer Component [App-Layout](https://github.com/P
 - [I18N](https://github.com/appreciated/vaadin-app-layout/wiki/i18n-example)
 
 ### API
-- [AppLayoutBuilder](https://github.com/appreciated/vaadin-app-layout/wiki/app-layout-builder)
+- [AppLayoutBuilder](https://github.com/appreciated/vaadin-app-layout/wiki/AppLayoutBuilder)
 
 
