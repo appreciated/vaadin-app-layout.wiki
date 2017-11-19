@@ -6,7 +6,9 @@ The App-Layout relies on the Polymer Component [App-Layout](https://github.com/P
 
 ### [Styling](https://github.com/appreciated/vaadin-app-layout/wiki/Styling)
 
-### [Slack](https://join.slack.com/t/vaadin-app-layout/shared_invite/enQtMjczMTM5NjU0Mjk0LTljM2Y5YTFjMWY0ZDhmOWU3Njc4Yjk5NTI4ZTQ3MjY5YWU2ZGI4NjI1ZWMyOWIzYjBhM2VjMDI1ZjdkYTM5MjU)
+### [Slack Support](https://join.slack.com/t/vaadin-app-layout/shared_invite/enQtMjczMTM5NjU0Mjk0LTljM2Y5YTFjMWY0ZDhmOWU3Njc4Yjk5NTI4ZTQ3MjY5YWU2ZGI4NjI1ZWMyOWIzYjBhM2VjMDI1ZjdkYTM5MjU)
+
+### [Components](https://github.com/appreciated/vaadin-app-layout/wiki/Components)
 
 ### Examples
 - [Default (No CDI)](https://github.com/appreciated/vaadin-app-layout/wiki/default-example)
