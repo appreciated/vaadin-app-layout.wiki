@@ -16,21 +16,21 @@ To specify set one of the [Available Designs](https://github.com/appreciated/vaa
 ```
 AppLayoutBuilder::withDesign(AppBarDesign design)
 ```
-
-#### Add elements to the Menu
+#### Add Views to the Menu
 When adding Views you actually want to navigate to the AppLayout makes it easier for you to use the [Vaadin Navigator](https://vaadin.com/api/com/vaadin/navigator/Navigator.html).
 ```
 AppLayoutBuilder::add(String caption, Resource icon, Class<? extends View> element)
 ```
+#### Add Components to the Menu
 To add a plain Component which you manage yourself simply do
 ```
 AppLayoutBuilder::add(Component component)
 ```
+#### Add Menu Entries with a Click Action to the Menu
 To add a Navigation Element without an actual View but with a Click Event simply do as follows
 ```
 AppLayoutBuilder::addClickable(String caption, Resource icon, Button.ClickListener listener)
 ```
-
 #### Set the Default Navigation View
 To set the default navigation View. Note: This won't work at all when using CDI. 
 ```
