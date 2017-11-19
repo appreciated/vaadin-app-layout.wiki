@@ -2,7 +2,7 @@ The AppLayout is meant to be built via the `com.github.appreciated.app.layout.bu
 
 ### Basic Usage
 #### Receiving a Builder
-To receive a Builder you need to specify a Behavior [Available Behaviours](https://github.com/appreciated/vaadin-app-layout/wiki/Behaviors).
+To receive a Builder you need to specify one of the [Available Behaviors](https://github.com/appreciated/vaadin-app-layout/wiki/Behaviors).
 ```
 AppLayoutBuilder.get(Behaviour behaviour)
 ```
