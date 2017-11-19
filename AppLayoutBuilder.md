@@ -6,7 +6,8 @@ To receive a Builder you need to specify a Behavior [Available Behaviours](https
 ```
 AppLayoutBuilder.get(Behaviour behaviour)
 ```
-##### Advanced
+### Advanced Usage
+#### Receiving a Builder
 Also you can pass the builder your own AppLayout implementation
 ```
 AppLayoutBuilder.get(AppLayout appLayout)
