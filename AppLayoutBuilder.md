@@ -4,7 +4,7 @@ The AppLayout is meant to be built via the `com.github.appreciated.app.layout.bu
 #### Receiving a Builder
 To receive a Builder you need to specify one of the [Available Behaviors](https://github.com/appreciated/vaadin-app-layout/wiki/Behaviors).
 ```
-AppLayoutBuilder.get(Behaviour behaviour)
+AppLayoutBuilder::get(Behaviour behaviour)
 ```
 #### Set the Title
 To set the title use the following method.
@@ -26,7 +26,7 @@ When adding Views you actually want to navigate to the AppLayout makes it easier
 ```
 AppLayoutBuilder::add(String caption, Resource icon, Class<? extends View> element)
 ```
-To add Navigation Elements with a Badge
+To add a plain Component which you manage yourself simply do
 ```
 AppLayoutBuilder::add(Component component)
 ```
@@ -40,10 +40,6 @@ To set the default navigation View. Note: This won't work at all when using CDI.
 ```
 AppLayoutBuilder::withDefaultNavigationView(View view)
 ```
-
-
-  .add(new MenuHeader("App-Layout", "0.9.15", new ThemeResource("logo.png")), HEADER)
-
 
 ### Advanced Usage
 #### Receiving a Builder
