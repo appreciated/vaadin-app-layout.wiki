@@ -1,0 +1,3 @@
+Components that are served within this addon and are meant to be reused:
+* com.github.appreciated.app.layout.component.AppBarBadgeButton
+* com.github.appreciated.app.layout.component.AppBarButton
