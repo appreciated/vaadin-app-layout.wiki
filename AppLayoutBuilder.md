@@ -18,10 +18,6 @@ AppLayoutBuilder::withDesign(AppBarDesign design)
 ```
 
 #### Add elements to the Menu
-To add elements to menu you can simply do 
-```
-AppLayoutBuilder::add(Component component)
-```
 When adding Views you actually want to navigate to the AppLayout makes it easier for you to use the [Vaadin Navigator](https://vaadin.com/api/com/vaadin/navigator/Navigator.html).
 ```
 AppLayoutBuilder::add(String caption, Resource icon, Class<? extends View> element)
