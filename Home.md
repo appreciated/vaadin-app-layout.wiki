@@ -10,6 +10,8 @@ The App-Layout relies on the Polymer Component [App-Layout](https://github.com/P
 
 ### [Components](https://github.com/appreciated/vaadin-app-layout/wiki/Components)
 
+### [Customization](https://github.com/appreciated/vaadin-app-layout/wiki/Customization)
+
 ### Examples
 - [Default (No CDI)](https://github.com/appreciated/vaadin-app-layout/wiki/default-example)
 - [Spring & VaadinCDI](https://github.com/appreciated/vaadin-app-layout/wiki/spring-example)
