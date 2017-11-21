@@ -1,4 +1,6 @@
-| SASS Variable name | Default Value |Description |
+### SASS Variables 
+
+| Variable name | Default Value |Description |
 |---|---|---|
 | $al-bar-height | 64px | Sets the height of the bar on the top |
 | $al-bar-background-color | #4285f4 | Sets the background color of the bar on the top |
@@ -20,15 +22,14 @@
 | $al-menu-button-active-background-color |  rgba(valo-font-color($al-drawer-background-color), 0.1) | sets the background color for active navigation entries | 
 | $al-menu-button-active-font-color |  $v-focus-color | sets the font color for the active navigation entries | 
 
-#### Styling the Menu Button
-How could it be done? Try some of the following things:
-### Changing the preset iron-icon to another iron-icon via [JavaScript](https://vaadin.com/docs/v8/framework/advanced/advanced-javascript.html)
+### Styling the Menu Button
+#### Changing the preset iron-icon to another iron-icon via [JavaScript](https://vaadin.com/docs/v8/framework/advanced/advanced-javascript.html)
 [the available ones can befound here](https://www.webcomponents.org/element/PolymerElements/iron-icons/demo/demo/index.html):
 ```
 document.getElementById("toggle").setAttribute("icon", "tab");
 ```
 
-### Image icon or font icon via JS:
+#### Image icon or font icon via JS:
 ```
 document.getElementById("toggle").setAttribute("icon", "");
 ``` 
@@ -38,7 +39,7 @@ then style the button either via JS & CSS:
 document.getElementById("toggle").setAttribute("style", "background: red;");
 ```
 
-### [Manipulate it via CSS](https://vaadin.com/docs/v8/framework/themes/themes-creating.html):
+#### [Manipulate it via CSS](https://vaadin.com/docs/v8/framework/themes/themes-creating.html):
 ```
 // make the button icon transparent
 paper-icon-button#toggle {
