@@ -9,6 +9,8 @@
 | $al-bar-z-index | 10 | Sets the z-index of the bar on the top also the drawer will always recieve z-index + 1 on overlay  |
 | $al-drawer-shadow | 2px 2px 20px rgba(0, 0, 0, 0.3) | Sets the shadow of the drawer |
 | $al-drawer-background-color | lighten($v-background-color, 5%) | Sets the background color of the drawer |
+| $al-drawer-submenu-indention | 0px |  Sets the padding of submenus in the drawer |
+| $al-drawer-submenu-small-indention | 0px | Sets the padding of submenus in the small drawer |
 | $al-drawer-submenu-background-color | rgba(valo-font-color($al-drawer-background-color), 0.05) |  Sets the background color of submenus in the drawer |
 | $al-drawer-font-color | valo-font-color($al-drawer-background-color) | Sets the font color in the drawer |
 | $al-drawer-persistent-shadow | 0px 0px 15px 0px rgba(0, 0, 0, 0.15) | Sets the shadow for the persistent version of the drawer |
