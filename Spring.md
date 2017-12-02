@@ -41,9 +41,26 @@ public class MyUI extends UI {
 ```
 
 ### Default View
+The Default View always has a `@SpringView(name = "")`. If the User navigates to the default path `http://my-website.com/`
 ```
 @SpringView(name = "") 
 @MenuCaption("Home")
 @MenuIcon(VaadinIcons.HOME)
 public class FirstView extends VerticalLayout implements View {
+```
+
+### Other Views
+Other Views always require to have a unique `@SpringView(name = "<my-path>")`. 
+If the User navigates to the path `http://my-website.com/<my-path>` this View will be shown.
+```
+@SpringView(name = "second")
+@MenuCaption("Charts")
+@MenuIcon(VaadinIcons.SPLINE_CHART)
+public class SecondView extends VerticalLayout implements View {
+
+    @Override
+    public void enter(ViewChangeListener.ViewChangeEvent event) {
+    }
+
+}
 ```
