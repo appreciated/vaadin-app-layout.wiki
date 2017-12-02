@@ -47,6 +47,10 @@ The Default View always has a `@SpringView(name = "")`. If the User navigates to
 @MenuCaption("Home")
 @MenuIcon(VaadinIcons.HOME)
 public class FirstView extends VerticalLayout implements View {
+  
+   ...
+
+}
 ```
 
 ### Other Views
@@ -58,9 +62,7 @@ If the User navigates to the path `http://my-website.com/<my-path>` this View wi
 @MenuIcon(VaadinIcons.SPLINE_CHART)
 public class SecondView extends VerticalLayout implements View {
 
-    @Override
-    public void enter(ViewChangeListener.ViewChangeEvent event) {
-    }
+   ...
 
 }
 ```
