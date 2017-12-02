@@ -1,3 +1,5 @@
+
+### Initialization of the Menu
 ```
 @SpringUI
 @Viewport("initial-scale=1, maximum-scale=1")
@@ -36,4 +38,12 @@ public class MyUI extends UI {
         );
     }
 }
+```
+
+### Default View
+```
+@SpringView(name = "") 
+@MenuCaption("Home")
+@MenuIcon(VaadinIcons.HOME)
+public class FirstView extends VerticalLayout implements View {
 ```
