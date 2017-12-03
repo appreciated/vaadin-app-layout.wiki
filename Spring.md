@@ -41,7 +41,7 @@ public class MyUI extends UI {
 ```
 
 ### Default View
-The Default View always has a `@SpringView(name = "")`. If the User navigates to the default path `http://my-website.com/`
+The Default View always has a `@SpringView(name = "")`. If the User navigates to the default path `http://my-website.com/` this View will be shown. The Annotations `@MenuCaption("Home")` and `@MenuIcon(VaadinIcons.HOME)` are optional and can be used to set name and the icon for the menu entry that is generated for this view. To make them have an effect you need to set `AppLayoutBuilder::withNavigationElementInfoProvider(new DefaultSpringNavigationElementInfoProvider())`.
 ```
 @SpringView(name = "") 
 @MenuCaption("Home")
