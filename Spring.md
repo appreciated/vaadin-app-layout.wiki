@@ -1,6 +1,6 @@
 
 ### Initialization of the Menu
-When using `SpringViews` it is required to set `AppLayoutBuilder::withCDI(true)`. 
+When using `SpringViews` it is required to set `AppLayoutBuilder::withCDI(true)`.  
 Also it is necessary to inject a custom `Navigator` or a `ViewProvider` into the `AppLayout`. This can be done via `AppLayoutBuilder::withNavigatorProducer` as to be seen in the code example below.
 ```
 @SpringUI
