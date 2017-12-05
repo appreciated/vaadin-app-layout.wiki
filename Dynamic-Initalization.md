@@ -5,7 +5,7 @@ _Note: The same applies to the SubmenuBuilder._
 ```
 @Override
 protected void init(VaadinRequest vaadinRequest) {
-    // Build this tree any way (f.e. dynamically) you want
+    // Build there lists any way (f.e. dynamically) you want
     List<MenuItem> myDynamicSubmenu1 = Arrays.asList(
             new MenuItem("View2", View2.class, VaadinIcons.ABACUS),
             new MenuItem("View3", View3.class, VaadinIcons.ABACUS)
