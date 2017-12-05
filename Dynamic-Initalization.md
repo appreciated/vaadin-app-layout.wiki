@@ -1,5 +1,5 @@
 ### Dynamic Submenus 
-````
+```
 @Override
 protected void init(VaadinRequest vaadinRequest) {
     // Build this tree any way (f.e. dynamically) you want
