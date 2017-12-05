@@ -43,7 +43,6 @@ class MenuItem {
         this.icon = icon;
         this.viewClass = viewClass;
     }
-
 }
 ```
 
