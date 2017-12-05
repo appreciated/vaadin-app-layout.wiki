@@ -1,3 +1,50 @@
+### Dynamic Submenus 
+````
+@Override
+protected void init(VaadinRequest vaadinRequest) {
+    // Build this tree any way (f.e. dynamically) you want
+    List<MenuItem> myDynamicSubmenu1 = Arrays.asList(
+            new MenuItem("View2", View2.class, VaadinIcons.ABACUS),
+            new MenuItem("View3", View3.class, VaadinIcons.ABACUS)
+    );
+    List<MenuItem> myDynamicSubmenu2 = Arrays.asList(
+            new MenuItem("View4", View4.class, VaadinIcons.ABACUS),
+            new MenuItem("View5", View5.class, VaadinIcons.ABACUS)
+    );
+
+    AppLayoutBuilder builder = AppLayoutBuilder.get(Behaviour.LEFT_RESPONSIVE_HYBRID)
+            .withTitle("My Title")
+            .withDesign(AppBarDesign.MATERIAL)
+            .withDefaultNavigationView(MyDefaultView.class)
+            .add(new MenuHeader("My Title", new ThemeResource("icon.png")));
+
+    builder.add("View1", VaadinIcons.ABACUS, View1.class);
+
+    SubmenuBuilder submenu1 = SubmenuBuilder.get("Submenu1", VaadinIcons.FILE_TREE);
+    myDynamicSubmenu1.forEach(item -> submenu1.add(item.name, item.icon, item.viewClass));
+    builder.add(submenu1.build());
+
+    SubmenuBuilder submenu2 = SubmenuBuilder.get("Submenu2", VaadinIcons.FILE_TREE);
+    myDynamicSubmenu1.forEach(item -> submenu1.add(item.name, item.icon, item.viewClass));
+    builder.add(submenu2.build());
+
+    setContent(builder.build());
+}
+
+class MenuItem {
+    String name;
+    Resource icon;
+    Class<View> viewClass;
+
+    MenuItem(String name, Resource icon, Class<View> viewClass) {
+        this.name = name;
+        this.icon = icon;
+        this.viewClass = viewClass;
+    }
+
+}
+```
+
 #### Translating a tree like structure into menu elements
 ```
 @Override
