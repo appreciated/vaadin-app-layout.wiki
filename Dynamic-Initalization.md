@@ -20,8 +20,7 @@ protected void init(VaadinRequest vaadinRequest) {
             .withDesign(AppBarDesign.MATERIAL)
             .withDefaultNavigationView(MyDefaultView.class)
             .add(new MenuHeader("My Title", new ThemeResource("icon.png")));
-
-    builder.add("View1", VaadinIcons.ABACUS, View1.class);
+            .add("View1", VaadinIcons.ABACUS, View1.class);
 
     SubmenuBuilder submenu1 = SubmenuBuilder.get("Submenu1", VaadinIcons.FILE_TREE);
     myDynamicSubmenu1.forEach(item -> submenu1.add(item.name, item.icon, item.viewClass));
