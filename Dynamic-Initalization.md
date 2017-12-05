@@ -48,6 +48,8 @@ class MenuItem {
 ```
 
 ### Translating a tree like structure into menu elements
+You might have the problem that you already have a menu structure but don't know how to translate it into this menu. Here is an example how to do it:
+
 ```
 @Override
 protected void init(VaadinRequest vaadinRequest) {
