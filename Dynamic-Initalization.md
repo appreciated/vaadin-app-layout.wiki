@@ -1,4 +1,4 @@
-#### When already having a tree like structure for the menu but you don't know how to translate it into the menu
+#### Translating a tree like structure into menu elements
 ```
 @Override
 protected void init(VaadinRequest vaadinRequest) {
