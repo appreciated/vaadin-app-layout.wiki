@@ -45,7 +45,7 @@ class MenuItem {
 }
 ```
 
-#### Translating a tree like structure into menu elements
+### Translating a tree like structure into menu elements
 ```
 @Override
 protected void init(VaadinRequest vaadinRequest) {
