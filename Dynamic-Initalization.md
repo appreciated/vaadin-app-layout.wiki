@@ -1,5 +1,5 @@
 ### Dynamic Submenus 
-On the first glance it might look like the menu could not be configured with dynamic content. In fact it is actually very easy if you don't build the menu steight away but keep the instance of the builder instead. This allows you to call the `add` method dynamically from other places. 
+On the first glance it might look like the menu could not be configured with dynamic content. In fact it is actually very easy if you don't build the menu steight away but keep the instance of the builder instead. This allows you to call the `add` method dynamically from other places.  
 _Note: By the way the same can be done with the SubmenuBuilder._
 ```
 @Override
