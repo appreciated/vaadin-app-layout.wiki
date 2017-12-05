@@ -1,7 +1,7 @@
 ### Dynamic Submenus 
 On the first glance it might look like the AppLayout cannot be configured with dynamic content.  
 In fact it is actually very easy to do so. If you don't build the menu steight away but keep the instance of the Builder instead and build right before adding it to the UI / Layout. This allows you to call the `add` method dynamically from other places.  
-_Note: By the way the same can be done with the SubmenuBuilder._
+_Note: By the same applies to the SubmenuBuilder._
 ```
 @Override
 protected void init(VaadinRequest vaadinRequest) {
