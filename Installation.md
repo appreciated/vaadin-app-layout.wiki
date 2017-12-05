@@ -9,7 +9,7 @@
 ````
 #### 1.5 [Optional - Only if you are planning to work with the Vaadin Designer (1/2)](https://github.com/appreciated/vaadin-app-layout#working-with-vaadin-designer-1-or-2)
 
-#### 2. Install the dependency by running a Maven goal (this step differs depending on the IDE you use)  
+#### 2. Install the dependency by running a Maven goal  
 
 Console
 ````
