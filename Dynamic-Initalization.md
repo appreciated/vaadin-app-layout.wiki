@@ -45,6 +45,8 @@ class MenuItem {
     }
 }
 ```
+_Note: Replace MenuItem with your own entity._
+
 
 ### Translating a tree like structure into menu elements
 You might have the problem that you already have a menu structure but don't know how to translate it into this menu. Here is an example how it can be done:
@@ -114,3 +116,4 @@ class MenuItem {
     }
 }
 ```
+_Note: Replace MenuItem with your own entity._
