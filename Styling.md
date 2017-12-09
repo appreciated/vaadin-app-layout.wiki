@@ -23,6 +23,11 @@
 | $al-menu-submenu-max-height |  999px |  Sets the maximum height for submenus in the drawer  |
 | $al-menu-button-active-background-color |  rgba(valo-font-color($al-drawer-background-color), 0.1) | sets the background color for active navigation entries | 
 | $al-menu-button-active-font-color |  $v-focus-color | sets the font color for the active navigation entries | 
+| $al-menu-button-horizontal-padding | round($v-unit-size/2.4) + round($v-border-radius/3) | set the horizontal padding of menu elements | 
+| $al-menu-button-height | 48px | sets height of navigation elements | 
+| $al-menu-button-spacing | round($v-unit-size/3) | sets the spacing between navigation elements | 
+| $al-menu-section-padding | round($v-unit-size) | sets the padding between the TOP, DEFAULT and BOTTOM sections |  
+
 
 ### Styling the Menu Button
 #### Changing the preset iron-icon to another iron-icon via [JavaScript](https://vaadin.com/docs/v8/framework/advanced/advanced-javascript.html)
