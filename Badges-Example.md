@@ -3,7 +3,6 @@ Badges are additional Labels that are meant to show a number but actually can al
 ```
 public class DemoUI extends UI {
     DefaultBadgeHolder badge = new DefaultBadgeHolder();
-    private VerticalLayout holder;
 
     @Override
     protected void init(VaadinRequest request) {
