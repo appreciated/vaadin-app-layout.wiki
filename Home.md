@@ -20,7 +20,7 @@ The App-Layout relies on the Polymer Component [App-Layout](https://github.com/P
 - [I18N](https://github.com/appreciated/vaadin-app-layout/wiki/I18N-Support)
 - [Dynamic Initalization](https://github.com/appreciated/vaadin-app-layout/wiki/Dynamic-Initalization)
 - [Badges](https://github.com/appreciated/vaadin-app-layout/wiki/Badges-Example)
-
+- [Notifications](https://github.com/appreciated/vaadin-app-layout/wiki/Notifications-Example)
 ### API
 - [AppLayoutBuilder](https://github.com/appreciated/vaadin-app-layout/wiki/AppLayoutBuilder)
 
