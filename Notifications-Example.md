@@ -1,3 +1,5 @@
+![](https://github.com/appreciated/blob/blob/master/app-layout/notifications.PNG?raw=true)
+
 To show to the user notifications. You can do as follows:
 
 ```
