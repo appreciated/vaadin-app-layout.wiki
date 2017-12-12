@@ -19,8 +19,11 @@ The App-Layout relies on the Polymer Component [App-Layout](https://github.com/P
 - [Spring & VaadinCDI](https://github.com/appreciated/vaadin-app-layout/wiki/Spring)
 - [I18N](https://github.com/appreciated/vaadin-app-layout/wiki/I18N-Support)
 - [Dynamic Initalization](https://github.com/appreciated/vaadin-app-layout/wiki/Dynamic-Initalization)
+
+### Features
 - [Badges](https://github.com/appreciated/vaadin-app-layout/wiki/Badges-Example)
 - [Notifications](https://github.com/appreciated/vaadin-app-layout/wiki/Notifications-Example)
+
 ### API
 - [AppLayoutBuilder](https://github.com/appreciated/vaadin-app-layout/wiki/AppLayoutBuilder)
 
