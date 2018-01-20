@@ -15,10 +15,12 @@ The App-Layout relies on the Polymer Component [App-Layout](https://github.com/P
 ### [Slack Support](https://join.slack.com/t/vaadin-app-layout/shared_invite/enQtMjczMTM5NjU0Mjk0LTljM2Y5YTFjMWY0ZDhmOWU3Njc4Yjk5NTI4ZTQ3MjY5YWU2ZGI4NjI1ZWMyOWIzYjBhM2VjMDI1ZjdkYTM5MjU)
 
 ### Examples
-- [Basic Example (No CDI)](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/basic/src/main/java/com/github/appreciated/demo/DemoUI.java#L35-L58)
-#### Annotation based
-- [Spring / VaadinCDI](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/spring-cdi/src/main/java/com/github/appreciated/demo/DemoUI.java#L41-L64)
-- [No CDI](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/basic-short/src/main/java/com/github/appreciated/demo/DemoUI.java#L36-L52)
+- [Basic (without CDI)](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/basic/src/main/java/com/github/appreciated/demo/DemoUI.java#L35-L58)
+- Annotation based
+   - [Basic (without CDI)](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/basic-short/src/main/java/com/github/appreciated/demo/DemoUI.java#L36-L52)
+  - [Spring / VaadinCDI](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/spring-cdi/src/main/java/com/github/appreciated/demo/DemoUI.java#L41-L64)
+- [Without Navigator](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/spring-cdi/src/main/java/com/github/appreciated/demo/DemoUI.java#L41-L64)
+ 
 #### Advanced usage
 - [I18N](https://github.com/appreciated/vaadin-app-layout/wiki/I18N-Support)
 - [Dynamic Initalization](https://github.com/appreciated/vaadin-app-layout/wiki/Dynamic-Initalization)
