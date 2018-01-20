@@ -16,7 +16,7 @@ The App-Layout relies on the Polymer Component [App-Layout](https://github.com/P
 
 ### Examples
 - [Default (No CDI)](https://github.com/appreciated/vaadin-app-layout/wiki/default-example)
-- [Spring & VaadinCDI](https://github.com/appreciated/vaadin-app-layout/wiki/Spring)
+- [Spring & VaadinCDI](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/spring-cdi/src/main/java/com/github/appreciated/demo/DemoUI.java)
 - [I18N](https://github.com/appreciated/vaadin-app-layout/wiki/I18N-Support)
 - [Dynamic Initalization](https://github.com/appreciated/vaadin-app-layout/wiki/Dynamic-Initalization)
 
