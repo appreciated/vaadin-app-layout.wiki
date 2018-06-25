@@ -2,13 +2,13 @@ This is the Wiki for the [App-Layout Addon](https://vaadin.com/directory/compone
 
 The App-Layout relies on the Polymer Component [App-Layout](https://github.com/PolymerElements/app-layout) to provide a responsive Menu with gesture support for a native like user experience.
 
-### [Installation](https://github.com/appreciated/vaadin-app-layout/wiki/Installation)
+### [Installation](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-8-|-Installation)
 
-### [Styling](https://github.com/appreciated/vaadin-app-layout/wiki/Styling)
+### [Styling](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-8-|-Styling)
 
-### [Components](https://github.com/appreciated/vaadin-app-layout/wiki/Components)
+### [Components](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-8-|-Components)
 
-### [Customization](https://github.com/appreciated/vaadin-app-layout/wiki/Customization)
+### [Customization](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-8-|-Customization)
 
 ### [Slack Support](https://join.slack.com/t/vaadin-app-layout/shared_invite/enQtMjczMTM5NjU0Mjk0LTljM2Y5YTFjMWY0ZDhmOWU3Njc4Yjk5NTI4ZTQ3MjY5YWU2ZGI4NjI1ZWMyOWIzYjBhM2VjMDI1ZjdkYTM5MjU)
 
@@ -24,12 +24,12 @@ The App-Layout relies on the Polymer Component [App-Layout](https://github.com/P
     - [Without Navigator](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/no-navigator/src/main/java/com/github/appreciated/demo/DemoUI.java#L35-L52)
  
 #### Advanced usage
-- [I18N](https://github.com/appreciated/vaadin-app-layout/wiki/I18N-Support)
-- [Dynamic Initalization](https://github.com/appreciated/vaadin-app-layout/wiki/Dynamic-Initalization)
+- [I18N](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-8-|-I18N-Support)
+- [Dynamic Initalization](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-8-|-Dynamic-Initalization)
 
 ### Features
-- [Badges](https://github.com/appreciated/vaadin-app-layout/wiki/Badges-Example)
-- [Notifications](https://github.com/appreciated/vaadin-app-layout/wiki/Notifications-Example)
+- [Badges](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-8-|-Badges)
+- [Notifications](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-8-|-Notifications)
 
 ### API
-- [AppLayoutBuilder](https://github.com/appreciated/vaadin-app-layout/wiki/AppLayoutBuilder)
+- [AppLayoutBuilder](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-8-|-AppLayoutBuilder)
