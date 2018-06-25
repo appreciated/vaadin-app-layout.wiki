@@ -1,6 +1,4 @@
-## Under Construction
-
-This is the Wiki for the [App-Layout Addon](https://vaadin.com/directory/component/app-layout-add-on) for Vaadin. 
+This is the Wiki for the [App-Layout Addon](https://vaadin.com/directory/component/app-layout-add-on) for Vaadin 8. 
 
 The App-Layout relies on the Polymer Component [App-Layout](https://github.com/PolymerElements/app-layout) to provide a responsive Menu with gesture support for a native like user experience.
 
