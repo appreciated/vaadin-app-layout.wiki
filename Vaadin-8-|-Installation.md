@@ -4,7 +4,7 @@
 <dependency>
    <groupId>com.github.appreciated</groupId>
    <artifactId>app-layout-addon</artifactId>
-   <version>0.9.19</version>
+   <version>1.0.0</version>
 </dependency>
 ````
 #### 1.5 [Optional - Only if you are planning to work with the Vaadin Designer (1/2)](https://github.com/appreciated/vaadin-app-layout#working-with-vaadin-designer-1-or-2)
