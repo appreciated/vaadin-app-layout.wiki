@@ -15,7 +15,7 @@ The App-Layout relies on the Polymer Component [App-Layout](https://www.webcompo
 ### Examples
 
 - Plain
-    - [Basic (without CDI)](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/basic-short/src/main/java/com/github/appreciated/demo/DemoUI.java#L36-L52)
+    - [Basic (without CDI)](https://github.com/appreciated/vaadin-app-layout/blob/dev-8.x/app-layout-examples/annotation-based/basic/src/main/java/com/github/appreciated/demo/DemoUI.java)
     - [Spring / VaadinCDI](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/spring-cdi/src/main/java/com/github/appreciated/demo/DemoUI.java#L41-L64)
     - [Without Navigator](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/no-navigator/src/main/java/com/github/appreciated/demo/DemoUI.java#L35-L52)
 - Annotation based
