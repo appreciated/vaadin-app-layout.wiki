@@ -2,7 +2,7 @@
 
 The important parts:
 * [HTML with custom Styles](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/app-layout-theme-example/src/main/resources/META-INF/resources/frontend/theming/custom.html)
-* [@HTMLImport in your Main View](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/app-layout-theme-example/src/main/java/com/github/appreciated/example/MainAppLayout.java#L32).
+* [@HtmlImport in your Main View](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/app-layout-theme-example/src/main/java/com/github/appreciated/example/MainAppLayout.java#L32).
 
 |Css Variable|Default value|Description|
 |---|---|---|
