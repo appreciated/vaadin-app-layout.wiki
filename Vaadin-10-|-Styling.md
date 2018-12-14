@@ -1,7 +1,7 @@
 |Css Variable|Default value|Description|
 |---|---|---|
-|--app-layout-primary-color|var(--lumo-primary-color)||
-|--app-layout-background|var(--lumo-base-color)||
+|--app-layout-primary-color|var(--lumo-primary-color)|primary color used as the accent color by many components|
+|--app-layout-background|var(--lumo-base-color)|background color of the content view|
 |--app-layout-font-size-header|var(--lumo-font-size-m)||
 |--app-layout-font-size-menu|var(--lumo-font-size-m)||
 |--app-layout-font-size-notifications|var(--lumo-font-size-m)||
