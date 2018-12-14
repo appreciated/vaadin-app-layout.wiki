@@ -1,9 +1,12 @@
+### Usage
 [To use the following css variables checkout the following example project](https://github.com/appreciated/vaadin-app-layout/tree/master/app-layout-examples/app-layout-theme-example)
 
 The important parts:
 * [HTML with custom Styles](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/app-layout-theme-example/src/main/resources/META-INF/resources/frontend/theming/custom.html)
 * [@HtmlImport in your Main View](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/app-layout-theme-example/src/main/java/com/github/appreciated/example/MainAppLayout.java#L32).
 
+
+### Css Varaibles
 |Css Variable|Default value|Description|
 |---|---|---|
 |--app-layout-primary-color|var(--lumo-primary-color)|primary color used as the accent color by many components|
