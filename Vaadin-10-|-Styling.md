@@ -1,3 +1,5 @@
+[To use the following css variables checkout the following example project](https://github.com/appreciated/vaadin-app-layout/tree/master/app-layout-examples/app-layout-theme-example)
+
 |Css Variable|Default value|Description|
 |---|---|---|
 |--app-layout-primary-color|var(--lumo-primary-color)|primary color used as the accent color by many components|
