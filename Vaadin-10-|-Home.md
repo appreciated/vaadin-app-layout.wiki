@@ -13,15 +13,12 @@ The App-Layout relies on the Polymer Component [App-Layout](https://www.webcompo
 
 ### Examples
 
-- Plain
-    - [Basic (without CDI)](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/basic-short/src/main/java/com/github/appreciated/demo/DemoUI.java#L36-L52)
-    - [Spring / VaadinCDI](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/spring-cdi/src/main/java/com/github/appreciated/demo/DemoUI.java#L41-L64)
-    - [Without Navigator](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/no-navigator/src/main/java/com/github/appreciated/demo/DemoUI.java#L35-L52)
-- Annotation based
-    - [Basic (without CDI)](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/basic-short/src/main/java/com/github/appreciated/demo/DemoUI.java#L36-L52)
-    - [Spring / VaadinCDI](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/spring-cdi/src/main/java/com/github/appreciated/demo/DemoUI.java#L41-L64)
-    - [Without Navigator](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/no-navigator/src/main/java/com/github/appreciated/demo/DemoUI.java#L35-L52)
- 
+
+- [Plain Example](https://github.com/appreciated/vaadin-app-layout/tree/V10/app-layout-examples/app-layout-examples-vaadin-10/app-layout-annotation-example) 
+- [Annotation Example](https://github.com/appreciated/vaadin-app-layout/tree/V10/app-layout-examples/app-layout-examples-vaadin-10/app-layout-annotation-example)
+- [Stick Footer Example](https://github.com/appreciated/vaadin-app-layout/tree/V10/app-layout-examples/app-layout-examples-vaadin-10/app-layout-sticky-footer-example) 
+- [Theme Example](https://github.com/appreciated/vaadin-app-layout/tree/V10/app-layout-examples/app-layout-examples-vaadin-10/app-layout-theme-example)
+
 #### Advanced usage
 - [I18N](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-10-|-I18N-Support)
 - [Dynamic Initalization](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-8-|-Dynamic-Initalization)
