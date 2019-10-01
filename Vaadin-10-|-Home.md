@@ -12,8 +12,6 @@ The App-Layout relies on the Polymer Component [App-Layout](https://www.webcompo
 ### [Slack Support](https://join.slack.com/t/vaadin-app-layout/shared_invite/enQtMjczMTM5NjU0Mjk0LTljM2Y5YTFjMWY0ZDhmOWU3Njc4Yjk5NTI4ZTQ3MjY5YWU2ZGI4NjI1ZWMyOWIzYjBhM2VjMDI1ZjdkYTM5MjU)
 
 ### Examples
-
-
 - [Plain Example](https://github.com/appreciated/vaadin-app-layout/tree/V10/app-layout-examples/app-layout-examples-vaadin-10/app-layout-annotation-example) 
 - [Annotation Example](https://github.com/appreciated/vaadin-app-layout/tree/V10/app-layout-examples/app-layout-examples-vaadin-10/app-layout-annotation-example)
 - [Stick Footer Example](https://github.com/appreciated/vaadin-app-layout/tree/V10/app-layout-examples/app-layout-examples-vaadin-10/app-layout-sticky-footer-example) 
