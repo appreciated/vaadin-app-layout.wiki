@@ -24,5 +24,4 @@ The App-Layout relies on the Polymer Component [App-Layout](https://www.webcompo
 - [Badges](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-10-|-Badges)
 - [Notifications](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-10-|-Notifications)
 
-### API
-- [AppLayoutBuilder](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-10-|-AppLayoutBuilder)
+### [API](https://vaadin.com/directory/component/app-layout-add-on/2.1.1/api)
