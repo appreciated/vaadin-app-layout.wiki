@@ -18,7 +18,6 @@ The App-Layout relies on the Polymer Component [App-Layout](https://www.webcompo
 - [Theme Example](https://github.com/appreciated/vaadin-app-layout/tree/V10/app-layout-examples/app-layout-examples-vaadin-10/app-layout-theme-example)
 
 #### Advanced usage
-- [I18N](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-10-|-I18N-Support)
 - [Dynamic Initalization](https://github.com/appreciated/vaadin-app-layout/wiki/Vaadin-8-|-Dynamic-Initalization)
 
 ### Features
