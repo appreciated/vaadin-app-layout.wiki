@@ -1,5 +1,5 @@
 ### Usage
-[To use the following css variables checkout the following example project](https://github.com/appreciated/vaadin-app-layout/tree/master/app-layout-examples/app-layout-theme-example)
+[To use the following css variables checkout the following example project](https://github.com/appreciated/vaadin-app-layout/tree/V10/app-layout-examples/app-layout-examples-vaadin-10/app-layout-theme-example)
 
 The important parts:
 * [HTML with custom Styles](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/app-layout-theme-example/src/main/resources/META-INF/resources/frontend/theming/custom.html)
