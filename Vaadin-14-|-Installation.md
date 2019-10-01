@@ -18,3 +18,6 @@ Add the following lines to you POM
 ```
 
 ### 2. Run Maven goal
+```
+mvn vaadin:prepare-frontend
+```
