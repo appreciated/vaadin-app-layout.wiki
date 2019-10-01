@@ -1,9 +1,13 @@
-### Usage
-[To use the following css variables checkout the following example project](https://github.com/appreciated/vaadin-app-layout/tree/master/app-layout-examples/app-layout-theme-example)
+There are in general two ways to style Vaadin Components. The easier one is using CSS varaibles the other is to use the `vaadin-themable-mixin` (which is not yet supported).
 
-The important parts:
-* [HTML with custom Styles](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/app-layout-theme-example/src/main/resources/META-INF/resources/frontend/theming/custom.html)
-* [@HtmlImport in your Main View](https://github.com/appreciated/vaadin-app-layout/blob/master/app-layout-examples/app-layout-theme-example/src/main/java/com/github/appreciated/example/MainAppLayout.java#L32).
+### Styling using `vaadin-themable-mixin`
+**_Not yet supported_**
+
+### CSS Variable Usage
+The usage of the Css Variable is straightforward, create a CSS file in your Project ans import it by using the `@CssImport` annotation in your `AppLayoutRouterLayout` implementation. 
+Note that you are not able to style the Components directly due to the nature of shadow DOM this can only be done using `vaadin-themable-mixin`.
+
+
 
 
 ### Css Varaibles
