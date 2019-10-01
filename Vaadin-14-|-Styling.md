@@ -4,7 +4,7 @@ There are in general two ways to style Vaadin Components. The easier one is usin
 **_Not yet supported_**
 
 ### CSS Variable Usage
-The usage of the Css Variable is straightforward, create a CSS file in your Project ans import it by using the `@CssImport` annotation in your `AppLayoutRouterLayout` implementation. 
+The usage of the Css Variable is straightforward, create a CSS file in your Project ans import it by using the `@CssImport` annotation in your `AppLayoutRouterLayout` implementation.  
 Note that you are not able to style the Components directly due to the nature of shadow DOM this can only be done using `vaadin-themable-mixin`.
 
 
