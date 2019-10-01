@@ -1,7 +1,6 @@
-## Installation
+## Installation under Maven
 
-
-### 1. update POM
+### 1. Update POM
 Add the following lines to you POM
 ```
 <dependency>
