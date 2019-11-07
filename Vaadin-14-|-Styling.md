@@ -1,7 +1,8 @@
 There are in general two ways to style Vaadin Components. The easier one is using CSS variables the other is to use the `vaadin-themable-mixin` (which is not yet supported).
 
 ### Styling using `vaadin-themable-mixin`
-**_Not yet supported_**
+ 
+... See theme example
 
 ### CSS Variable Usage
 The usage of the Css Variable is straightforward, create a CSS file in your Project and import it by using the `@CssImport` annotation in your `AppLayoutRouterLayout` implementation. 
