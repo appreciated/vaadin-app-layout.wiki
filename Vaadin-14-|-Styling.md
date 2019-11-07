@@ -1,4 +1,4 @@
-There are in general two ways to style Vaadin Components. The easier one is using CSS varaibles the other is to use the `vaadin-themable-mixin` (which is not yet supported).
+There are in general two ways to style Vaadin Components. The easier one is using CSS variables the other is to use the `vaadin-themable-mixin` (which is not yet supported).
 
 ### Styling using `vaadin-themable-mixin`
 **_Not yet supported_**
